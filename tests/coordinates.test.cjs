@@ -1,0 +1,1 @@
+const assert=require("node:assert/strict");const {imagePoint}=require("../src/coordinates.js");assert.deepEqual(imagePoint(0,0,1600,900),[900,0]);assert.deepEqual(imagePoint(1,1,1600,900),[0,1600]);assert.deepEqual(imagePoint(.5,.5,1600,900),[450,800]);assert.throws(()=>imagePoint(2,0,1600,900),RangeError);console.log("4 coordinate checks passed");
