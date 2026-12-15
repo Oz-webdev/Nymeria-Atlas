@@ -25,7 +25,7 @@ const DEMO_MAP = {
       "id": "demo-3",
       "name": "Lakeside marker",
       "type": "Settlement",
-      "x": 0.6,
+      "x": 0.57,
       "y": 0.52,
       "description": "Example of a marker beside an inland lake. Player wiki links will be added after approval."
     },
